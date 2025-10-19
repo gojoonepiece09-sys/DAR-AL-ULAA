@@ -1,0 +1,4 @@
+books/
+  quran-studies.pdf
+  hadith-intro.pdf
+  islamic-history.pdf
